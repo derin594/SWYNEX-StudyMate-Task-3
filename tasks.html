@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate - My Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>StudyMate - My Tasks</h1>
+
+    <div class="task-container">
+        <h2>Add Your Study Task</h2>
+
+        <input type="text" id="taskInput"
+            placeholder="Enter your task">
+
+        <button onclick="addTask()">Add Task</button>
+
+        <h2>My Task List</h2>
+
+        <p id="emptyMessage">No tasks added yet!</p>
+
+        <ul id="taskList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
